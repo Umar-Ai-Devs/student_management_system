@@ -36,12 +36,12 @@ def register():
     email = request.form.get('email')
     password = request.form.get('password')
 
-    image = request.files.get('image')
+    # image = request.files.get('image')
 
-    filename = secure_filename(image.filename)
-    upload_path = os.path.join('uploads/profile', filename)
-    os.makedirs('uploads/profile', exist_ok=True)
-    image.save(upload_path)
+    # filename = secure_filename(image.filename)
+    # upload_path = os.path.join('uploads/profile', filename)
+    # os.makedirs('uploads/profile', exist_ok=True)
+    # image.save(upload_path)
 
 
     if not name or not email or not password:
